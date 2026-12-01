@@ -73,8 +73,8 @@ class MainActivity : AppCompatActivity() {
             maDon_2205 = maDon_2205,
             tenKhach_2205 = tenKhach_2205,
             soLuong_2205 = soLuong_2205,
-            vietTat_2205 = vietTat,
-            nhomDon_2205 = nhomDon
+            tenVietTat_2205 = vietTat,
+            nhomPhanLoai_2205 = nhomDon
         )
         danhSachDon_2205.add(donMoi)
         adapter_2205.capNhatDanhSach_2205(danhSachDon_2205)
@@ -100,8 +100,8 @@ class MainActivity : AppCompatActivity() {
             Mã: ${don.maDon_2205}
             Tên đầy đủ: ${don.tenKhach_2205}
             Số lượng ban đầu: ${don.soLuong_2205}
-             Tên viết tắt: ${don.vietTat_2205}
-            Nhóm phân loại: ${don.nhomDon_2205}
+             Tên viết tắt: ${don.tenVietTat_2205}
+            Nhóm phân loại: ${don.nhomPhanLoai_2205}
             Tiền gốc: ${don.tienGoc_2205}đ
         """.trimIndent()
 
